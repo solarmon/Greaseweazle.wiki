@@ -33,3 +33,6 @@ In the Arduino code you can then display the 't' character by using the followin
 ```
 Display.displayNum(0, 22);  // Show letter 't' (0x78)
 ```
+A useful online LED display calculator can be found at:
+
+http://www.uize.com/examples/seven-segment-display.html
